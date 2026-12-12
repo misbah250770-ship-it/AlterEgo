@@ -1,0 +1,30 @@
+kind: wasmer.io/App.v0
+owner: misbah250770
+name: alterego-portal
+package: .
+debug: false
+
+env:
+  APP_NAME: AlterEgo
+  APP_ENV: production
+  APP_KEY: base64:ejAu6odKI6DF4FzkdMthE1bYYv6Dohw2KMnpqLEq4wE=
+  APP_DEBUG: "false"
+  APP_URL: https://alterego-portal.wasmer.app
+  APP_LOCALE: id
+  APP_FALLBACK_LOCALE: en
+  LOG_CHANNEL: stderr
+  DB_CONNECTION: mysql
+  DB_SSL_VERIFY_SERVER_CERT: "false"
+  SESSION_DRIVER: database
+  SESSION_SECURE_COOKIE: "true"
+  CACHE_STORE: database
+  QUEUE_CONNECTION: sync
+  AVATAR_DISK: public
+
+capabilities:
+  database:
+    engine: mysql
+
+cdn_cache:
+  enabled: false
+app_id: da_n73IatAU1AZj
